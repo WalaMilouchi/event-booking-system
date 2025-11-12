@@ -1,0 +1,43 @@
+{
+	"info": {
+		"_postman_id": "0774e833-0299-48e1-95ce-70c14eb58a8f",
+		"name": "Event Booking API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50007728",
+		"_collection_link": "https://wala-milouchi-4846549.postman.co/workspace/milouchi-wala's-Workspace~9c88fc39-7f87-479d-812f-91735d83170a/collection/50007728-0774e833-0299-48e1-95ce-70c14eb58a8f?action=share&source=collection_link&creator=50007728"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
